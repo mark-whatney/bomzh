@@ -1,6 +1,10 @@
 object MainForm: TMainForm
   Left = 0
   Top = 0
+  Margins.Left = 0
+  Margins.Top = 0
+  Margins.Right = 0
+  Margins.Bottom = 0
   Caption = 'Bomzh'
   ClientHeight = 620
   ClientWidth = 1000
@@ -19,7 +23,7 @@ object MainForm: TMainForm
     Width = 100
     Height = 601
     Align = alLeft
-    BevelOuter = bvNone
+    BevelOuter = bvLowered
     Padding.Left = 10
     Padding.Top = 10
     Padding.Right = 10
@@ -27,9 +31,9 @@ object MainForm: TMainForm
     TabOrder = 0
     object btnProfiles: TButton
       AlignWithMargins = True
-      Left = 10
-      Top = 10
-      Width = 80
+      Left = 11
+      Top = 11
+      Width = 78
       Height = 50
       Margins.Left = 0
       Margins.Top = 0
@@ -43,9 +47,9 @@ object MainForm: TMainForm
     end
     object btnProxy: TButton
       AlignWithMargins = True
-      Left = 10
-      Top = 70
-      Width = 80
+      Left = 11
+      Top = 71
+      Width = 78
       Height = 50
       Margins.Left = 0
       Margins.Top = 0
@@ -59,9 +63,9 @@ object MainForm: TMainForm
     end
     object btnSettings: TButton
       AlignWithMargins = True
-      Left = 10
-      Top = 536
-      Width = 80
+      Left = 11
+      Top = 535
+      Width = 78
       Height = 50
       Margins.Left = 0
       Margins.Top = 0
@@ -87,6 +91,7 @@ object MainForm: TMainForm
       Width = 900
       Height = 601
       Align = alClient
+      BevelOuter = bvNone
       Columns = <
         item
           Caption = '#'
