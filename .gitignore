@@ -25,6 +25,12 @@
 *.res
 *.dfm.bak
 *.pas.bak
+*.dproj.local
+*.tvsconfig
+*.identcache
+*.local
+*.drc
+*.dcpil
 
 # Database files
 *.db
