@@ -1,0 +1,62 @@
+# Delphi compiled files
+*.dcu
+*.dcpil
+*.drc
+*.local
+*.identcache
+*.tvsconfig
+*.dproj.local
+*.dsk
+*.~*
+*.tmp
+*.log
+
+# Executables
+*.exe
+*.dll
+*.bpl
+*.so
+*.dylib
+
+# IDE files
+*.dsk
+*.dof
+*.cfg
+*.res
+*.dfm.bak
+*.pas.bak
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.bh
+
+# Chrome profiles and extensions
+chrome_profiles/
+chrome_extensions/
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/

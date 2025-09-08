@@ -1,0 +1,145 @@
+object MainForm: TMainForm
+  Left = 0
+  Top = 0
+  Caption = 'Bomzh'
+  ClientHeight = 620
+  ClientWidth = 1000
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -16
+  Font.Name = 'Roboto'
+  Font.Style = []
+  Position = poScreenCenter
+  TextHeight = 19
+  object pnlLeft: TPanel
+    Left = 0
+    Top = 0
+    Width = 100
+    Height = 601
+    Align = alLeft
+    BevelOuter = bvNone
+    Padding.Left = 10
+    Padding.Top = 10
+    Padding.Right = 10
+    Padding.Bottom = 10
+    TabOrder = 0
+    object btnProfiles: TButton
+      AlignWithMargins = True
+      Left = 10
+      Top = 10
+      Width = 80
+      Height = 50
+      Margins.Left = 0
+      Margins.Top = 0
+      Margins.Right = 0
+      Margins.Bottom = 10
+      Action = actProfileManager
+      Align = alTop
+      Caption = 'Profile Manager'
+      TabOrder = 0
+      WordWrap = True
+    end
+    object btnProxy: TButton
+      AlignWithMargins = True
+      Left = 10
+      Top = 70
+      Width = 80
+      Height = 50
+      Margins.Left = 0
+      Margins.Top = 0
+      Margins.Right = 0
+      Margins.Bottom = 10
+      Action = actProxyList
+      Align = alTop
+      Caption = 'Proxy Manager'
+      TabOrder = 1
+      WordWrap = True
+    end
+    object btnSettings: TButton
+      AlignWithMargins = True
+      Left = 10
+      Top = 536
+      Width = 80
+      Height = 50
+      Margins.Left = 0
+      Margins.Top = 0
+      Margins.Right = 0
+      Margins.Bottom = 5
+      Align = alBottom
+      Caption = 'Settings'
+      TabOrder = 2
+      WordWrap = True
+    end
+  end
+  object pnlMain: TPanel
+    Left = 100
+    Top = 0
+    Width = 900
+    Height = 601
+    Align = alClient
+    BevelOuter = bvNone
+    TabOrder = 1
+    object ListView: TListView
+      Left = 0
+      Top = 0
+      Width = 900
+      Height = 601
+      Align = alClient
+      Columns = <
+        item
+          Caption = '#'
+        end
+        item
+          Caption = 'Profile'
+          Width = 200
+        end
+        item
+          Caption = 'Status'
+          Width = 100
+        end
+        item
+          Caption = 'Proxy'
+          Width = 200
+        end
+        item
+          Caption = 'Notes'
+          Width = 200
+        end>
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -16
+      Font.Name = 'Verdana'
+      Font.Style = []
+      ReadOnly = True
+      RowSelect = True
+      ParentFont = False
+      TabOrder = 0
+      ViewStyle = vsReport
+      OnDblClick = ListViewDblClick
+    end
+  end
+  object StatusBar: TStatusBar
+    Left = 0
+    Top = 601
+    Width = 1000
+    Height = 19
+    Panels = <>
+    SimplePanel = True
+  end
+  object ActionList: TActionList
+    Left = 400
+    Top = 200
+    object actLaunchProfile: TAction
+      Caption = 'Launch'
+    end
+    object actProxyList: TAction
+      Caption = 'Proxy'
+      OnExecute = actProxyListExecute
+    end
+    object actProfileManager: TAction
+      Caption = 'Profiles'
+      OnExecute = actProfileManagerExecute
+    end
+  end
+end
